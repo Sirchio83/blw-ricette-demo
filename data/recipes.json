@@ -1,0 +1,135 @@
+[
+  {
+    "id": "1",
+    "slug": "zucca-al-forno-a-bastoncini",
+    "title": "Zucca al forno a bastoncini",
+    "subtitle": "Morbida e dolce, perfetta per la presa a palmo",
+    "age": "6m+",
+    "diet": "vegetariana",
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "servings": 4,
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "item": "zucca"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio",
+        "item": "olio extravergine d'oliva"
+      },
+      {
+        "qty": null,
+        "unit": null,
+        "item": "rosmarino"
+      }
+    ],
+    "steps": [
+      "Taglia la zucca a bastoncini spessi ~1-2 cm, senza buccia.",
+      "Condisci con poco olio e rosmarino.",
+      "Inforna a 190°C per 18–22 minuti: deve essere schiacciabile tra due dita."
+    ],
+    "safe_cut": {
+      "texture": "a_bastoncini",
+      "description": "Sezione 1–2 cm, morbida e schiacciabile."
+    },
+    "allergens": [],
+    "tips": [
+      "Servi tiepida, non bollente.",
+      "Controlla la morbidezza prima di servire."
+    ],
+    "images": {
+      "cover_url": ""
+    }
+  },
+  {
+    "id": "2",
+    "slug": "banana-a-striscioline",
+    "title": "Banana a striscioline",
+    "subtitle": "Taglio a 'grip' per presa facilitata",
+    "age": "6m+",
+    "diet": "vegana",
+    "prep_minutes": 2,
+    "cook_minutes": 0,
+    "servings": 2,
+    "ingredients": [
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "banana matura"
+      }
+    ],
+    "steps": [
+      "Sbuccia la banana e dividila in 3-4 striscioline lungo la fibra.",
+      "Offri 1-2 strisce alla volta."
+    ],
+    "safe_cut": {
+      "texture": "a_striscioline",
+      "description": "Strisce morbide, schiacciabili."
+    },
+    "allergens": [],
+    "tips": [
+      "Preferisci banane ben mature (punteggiature marroni)."
+    ],
+    "images": {
+      "cover_url": ""
+    }
+  },
+  {
+    "id": "3",
+    "slug": "polpettine-di-merluzzo-al-vapore",
+    "title": "Polpettine di merluzzo al vapore",
+    "subtitle": "Proteine morbide e saporite",
+    "age": "8m+",
+    "diet": "omnivora",
+    "prep_minutes": 15,
+    "cook_minutes": 12,
+    "servings": 4,
+    "ingredients": [
+      {
+        "qty": 300,
+        "unit": "g",
+        "item": "merluzzo",
+        "allergen": "pesce"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio",
+        "item": "pangrattato",
+        "allergen": "glutine"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio",
+        "item": "prezzemolo tritato"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio",
+        "item": "olio extravergine d'oliva"
+      }
+    ],
+    "steps": [
+      "Trita finemente il merluzzo verificando l'assenza di spine.",
+      "Mescola con pangrattato, olio e prezzemolo.",
+      "Forma polpette e cuoci a vapore 10–12 minuti (pesce opaco, 63°C interni)."
+    ],
+    "safe_cut": {
+      "texture": "morbida",
+      "description": "Rompi in fiocchi grossi schiacciabili con le dita."
+    },
+    "allergens": [
+      "pesce",
+      "glutine"
+    ],
+    "tips": [
+      "Versione senza glutine: pangrattato GF.",
+      "Verifica temperatura sicura (63°C)."
+    ],
+    "images": {
+      "cover_url": ""
+    }
+  }
+]

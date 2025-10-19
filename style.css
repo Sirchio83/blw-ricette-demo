@@ -1,0 +1,31 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);}
+.container{max-width:1040px;margin:0 auto;padding:16px}
+.button{display:inline-block;text-decoration:none;border:1px solid var(--ink);padding:10px 14px;border-radius:12px}
+.button.primary{background:var(--primary);border-color:var(--primary);color:white}
+.button.ghost{background:transparent;color:var(--ink)}
+.button.small{font-size:14px;padding:6px 10px;border-radius:10px}
+.hero{background:var(--hero);border-bottom:2px solid var(--ring)}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center}
+.hero-copy h1{margin:0 0 6px 0;font-size:36px}
+.hero-copy p{color:var(--muted)}
+.hero-art{min-height:220px;border-radius:20px;background:var(--hero-illustration), radial-gradient(1200px 400px at 30% -10%, rgba(255,255,255,.6), transparent);border:1px solid var(--ring)}
+.app{margin-top:14px}
+.panel{background:var(--card);border:1px solid #eee;border-radius:18px;padding:16px;margin-bottom:16px}
+.filters{display:grid;grid-template-columns:1fr 180px 180px;gap:8px;margin-bottom:12px}
+.grid.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:flex;flex-direction:column;gap:6px}
+input,select{border:1px solid #e5e7eb;border-radius:12px;padding:10px;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{background:white;border:1px solid #eee;border-radius:16px;padding:14px}
+.card h3{margin:0 0 6px 0}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.badge{font-size:12px;padding:4px 8px;border-radius:999px;background:#f0f2f5;color:#333;border:1px solid #e5e7eb}
+.meta{font-size:13px;color:#555}
+.safe-box{background:#fff7ed;border:1px solid var(--accent);border-radius:14px;padding:12px;margin-top:10px}
+.foot{margin:24px 0 40px 0;color:#666;font-size:14px}
+.muted{color:var(--muted)}
+.align-right{text-align:right}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+}

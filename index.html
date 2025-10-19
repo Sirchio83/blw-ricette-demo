@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Svezzamento & Tagli Sicuri — Webapp</title>
+  <meta name="description" content="Webapp gratuita per svezzamento: tagli sicuri, ricette filtrabili, allergeni e consistenze.">
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Svezzamento & Tagli Sicuri</h1>
+        <p>Seleziona un alimento per vedere i <b>tagli sicuri</b> e scopri ricette adatte per età, dieta e consistenza.</p>
+        <div class="cta-row">
+          <a class="button primary" href="#" id="bookLink">📘 Acquista il libro</a>
+          <a class="button ghost" href="#app">Apri la webapp</a>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Copertina Libro in stile"></div>
+    </div>
+  </header>
+
+  <main id="app" class="container app">
+    <section class="panel">
+      <h2>🔎 Trova tagli sicuri per alimento</h2>
+      <div class="grid g2">
+        <label>Alimento
+          <select id="ingredientSelect"></select>
+        </label>
+        <label>Età
+          <select id="ageSelect">
+            <option value="6m+">6m+</option>
+            <option value="8m+">8m+</option>
+            <option value="10m+">10m+</option>
+            <option value="12m+">12m+</option>
+          </select>
+        </label>
+      </div>
+      <div id="safeCutResult" class="safe-box"></div>
+    </section>
+
+    <section class="panel">
+      <h2>🍽️ Ricette</h2>
+      <div class="filters">
+        <input id="q" type="search" placeholder="Cerca ingrediente o ricetta..." />
+        <select id="diet">
+          <option value="">Dieta</option>
+          <option value="omnivora">Onnivora</option>
+          <option value="vegetariana">Vegetariana</option>
+          <option value="vegana">Vegana</option>
+          <option value="senza_glutine">Senza glutine</option>
+          <option value="senza_latticini">Senza latticini</option>
+        </select>
+        <select id="texture">
+          <option value="">Consistenza</option>
+          <option value="morbida">Morbida</option>
+          <option value="schiacciabile">Schiacciabile</option>
+          <option value="a_striscioline">A striscioline</option>
+          <option value="a_bastoncini">A bastoncini</option>
+        </select>
+      </div>
+      <div id="results" class="cards"></div>
+    </section>
+  </main>
+
+  <footer class="container foot">
+    <div class="grid g2">
+      <div>
+        <p class="muted"><strong>Disclaimer:</strong> Informazioni a scopo informativo. Valuta sempre sviluppo, postura e abilità del bambino. Cuoci carni/uova/pesce a temperatura sicura. Consulta il pediatra in caso di dubbi.</p>
+      </div>
+      <div class="align-right">
+        <a class="button small" href="qr-placeholder.svg" download>Scarica QR (segnaposto)</a>
+      </div>
+    </div>
+    <p class="muted">© 2025 — Progetto BLW. Statico, gratuito.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

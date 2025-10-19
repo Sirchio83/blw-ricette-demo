@@ -1,0 +1,76 @@
+{
+  "banana": [
+    {
+      "age": "6m+",
+      "title": "Banana — 6m+",
+      "subtitle": "Striscioline morbide",
+      "texture": "a_striscioline",
+      "cut": "Dividi in 3-4 strisce lungo la fibra.",
+      "notes": "Offri 1-2 strisce alla volta."
+    },
+    {
+      "age": "8m+",
+      "title": "Banana — 8m+",
+      "subtitle": "Strisce più sottili o rondelle schiacciate",
+      "texture": "morbida",
+      "cut": "Se usi rondelle, schiacciale leggermente.",
+      "notes": "Sempre molto matura."
+    }
+  ],
+  "zucca": [
+    {
+      "age": "6m+",
+      "title": "Zucca — 6m+",
+      "subtitle": "Bastoncini spessi",
+      "texture": "a_bastoncini",
+      "cut": "1–2 cm di spessore, morbida e schiacciabile.",
+      "notes": "Cotta al forno o al vapore."
+    },
+    {
+      "age": "8m+",
+      "title": "Zucca — 8m+",
+      "subtitle": "Cubi morbidi o schiacciata",
+      "texture": "schiacciabile",
+      "cut": "Cubi di 1.5–2 cm, molto morbidi.",
+      "notes": ""
+    }
+  ],
+  "mela": [
+    {
+      "age": "6m+",
+      "title": "Mela — 6m+",
+      "subtitle": "Spicchi cotti morbidi",
+      "texture": "morbida",
+      "cut": "Spicchi grandi, cotti finché schiacciabili.",
+      "notes": "Evitare pezzi duri/crudi."
+    },
+    {
+      "age": "10m+",
+      "title": "Mela — 10m+",
+      "subtitle": "Bastoncini cotti o grattugiata",
+      "texture": "schiacciabile",
+      "cut": "Bastoncini morbidi o grattugiata fine.",
+      "notes": ""
+    }
+  ],
+  "uova": [
+    {
+      "age": "8m+",
+      "title": "Uova — 8m+",
+      "subtitle": "Omelette a strisce",
+      "texture": "a_striscioline",
+      "cut": "Taglia a strisce larghe 1–2 cm.",
+      "notes": "Cuocere completamente, niente parti liquide."
+    }
+  ],
+  "merluzzo": [
+    {
+      "age": "8m+",
+      "title": "Merluzzo — 8m+",
+      "subtitle": "Fiocchi morbidi",
+      "texture": "morbida",
+      "cut": "Rompi in fiocchi grossi schiacciabili.",
+      "notes": "Cottura completa, 63°C interni."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+:root{
+  --bg:#fffaf5;
+  --ink:#1b1b1b;
+  --muted:#6b7280;
+  --primary:#ff7a59; /* usa i colori della copertina */
+  --accent:#ffd166;
+  --card:#ffffff;
+  --ring:#ffe1d6;
+  --hero: linear-gradient(135deg, #fff1e6, #ffe7cc);
+  --hero-illustration:url('assets/cover-motif.svg');
+}
+/* Per cambiare tema, modifica --primary, --accent e l'immagine hero */
